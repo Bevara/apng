@@ -1,0 +1,52 @@
+{
+    "name": "apng",
+    "Format": [
+        "APNG"
+    ],
+    "version": "1.0.0",
+    "description": "APNG (animated PNG) decoder",
+    "filters": [
+        "apngdec"
+    ],
+    "help": "This filter decodes animated PNG (APNG) files using libpng: every frame is composited onto the canvas following its dispose and blend operations and output in turn, with the timing carried by the file. A still PNG gives one frame.",
+    "support": [
+        "image",
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/apng",
+    "filter_source": {
+        "apngdec": "dec_apng.c"
+    },
+    "extension": {
+        "apng": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "runtime": {
+        "apngdec": {
+            "outputs": [
+                {
+                    "property": "GF_PROP_PID_PIXFMT",
+                    "format": [
+                        "GF_PIXEL_RGB"
+                    ]
+                }
+            ]
+        }
+    },
+    "patents": {
+        "status": "royalty-free",
+        "note": "APNG (Mozilla, 2004; W3C PNG Third Edition, 2025), on top of PNG",
+        "checked": "2026-12-10"
+    }
+}
